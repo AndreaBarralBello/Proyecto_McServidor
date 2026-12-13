@@ -1,0 +1,4431 @@
+[{
+  "_id": {
+    "$oid": "6b1ac8adf2c7765ee1666152"
+  },
+  "fecha": {
+    "$date": "2026-12-10T15:43:41.830Z"
+  },
+  "pedido": "1796917421830",
+  "estado": 3,
+  "precio_total": 6,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ac8adf2c7765ee1666153"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ac8adf2c7765ee1666154"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T15:43:41.830Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ac944f2c7765ee166616b"
+  },
+  "fecha": {
+    "$date": "2026-12-10T15:46:12.525Z"
+  },
+  "pedido": "1796917572525",
+  "estado": 3,
+  "precio_total": 4,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ac944f2c7765ee166616c"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ac944f2c7765ee166616d"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T15:46:12.525Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ac98df2c7765ee1666174"
+  },
+  "fecha": {
+    "$date": "2026-12-10T15:47:25.686Z"
+  },
+  "pedido": "1796917645686",
+  "estado": 3,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ac98df2c7765ee1666175"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ac98df2c7765ee1666176"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T15:47:25.686Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1aca21f2c7765ee1666185"
+  },
+  "fecha": {
+    "$date": "2026-12-10T15:49:53.532Z"
+  },
+  "pedido": "1796917793532",
+  "estado": 3,
+  "precio_total": 10,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1aca21f2c7765ee1666186"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1aca21f2c7765ee1666187"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Grand McExtreme Bacon",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1aca21f2c7765ee1666188"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T15:49:53.532Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1aca79f2c7765ee1666192"
+  },
+  "fecha": {
+    "$date": "2026-12-10T15:51:21.303Z"
+  },
+  "pedido": "1796917881303",
+  "estado": 3,
+  "precio_total": 7,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1aca79f2c7765ee1666193"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1aca79f2c7765ee1666194"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T15:51:21.303Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1aca82f2c7765ee1666195"
+  },
+  "fecha": {
+    "$date": "2026-12-10T15:51:30.629Z"
+  },
+  "pedido": "1796917890629",
+  "estado": 3,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1aca82f2c7765ee1666196"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1aca82f2c7765ee1666197"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T15:51:30.629Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1acab7f2c7765ee16661b3"
+  },
+  "fecha": {
+    "$date": "2026-12-10T15:52:23.281Z"
+  },
+  "pedido": "1796917943281",
+  "estado": 3,
+  "precio_total": 41,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661b4"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661b5"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661b6"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661b7"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661b8"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661b9"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661ba"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661bb"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1acab7f2c7765ee16661bc"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T15:52:23.281Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ad296f2c7765ee16661d8"
+  },
+  "fecha": {
+    "$date": "2026-12-10T16:25:58.496Z"
+  },
+  "pedido": "1796919958496",
+  "estado": 3,
+  "precio_total": 29,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ad296f2c7765ee16661d9"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ad296f2c7765ee16661da"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ad296f2c7765ee16661db"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ad296f2c7765ee16661dc"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ad296f2c7765ee16661dd"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ad296f2c7765ee16661de"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-10T16:25:58.496Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1c76bb573e616a3db9ec8e"
+  },
+  "fecha": {
+    "$date": "2026-12-11T22:18:35.395Z"
+  },
+  "pedido": "1797027515395",
+  "estado": 3,
+  "precio_total": 21,
+  "productos": [
+    {
+      "producto_id": "prod-1",
+      "nombre": "Pedido Simulado #7225",
+      "precio": 21,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1c76bb573e616a3db9ec8f"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-11T22:18:35.395Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1c76bb573e616a3db9ec90"
+  },
+  "fecha": {
+    "$date": "2026-12-11T22:18:35.592Z"
+  },
+  "pedido": "1797027515592",
+  "estado": 3,
+  "precio_total": 22,
+  "productos": [
+    {
+      "producto_id": "prod-1",
+      "nombre": "Pedido Simulado #4661",
+      "precio": 22,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1c76bb573e616a3db9ec91"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-11T22:18:35.592Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1c76bd573e616a3db9ec92"
+  },
+  "fecha": {
+    "$date": "2026-12-11T22:18:37.383Z"
+  },
+  "pedido": "1797027517383",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "prod-1",
+      "nombre": "Pedido Simulado #3722",
+      "precio": 13,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1c76bd573e616a3db9ec93"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-11T22:18:37.383Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1d68440f68e474994ee640"
+  },
+  "fecha": {
+    "$date": "2026-12-12T15:29:08.818Z"
+  },
+  "pedido": "1797089348818",
+  "estado": 3,
+  "precio_total": 7,
+  "productos": [
+    {
+      "producto_id": "prod-1",
+      "nombre": "Pedido Simulado #8075",
+      "precio": 7,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d68440f68e474994ee641"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-12T15:29:08.818Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1d68450f68e474994ee642"
+  },
+  "fecha": {
+    "$date": "2026-12-12T15:29:09.478Z"
+  },
+  "pedido": "1797089349478",
+  "estado": 3,
+  "precio_total": 16,
+  "productos": [
+    {
+      "producto_id": "prod-1",
+      "nombre": "Pedido Simulado #9157",
+      "precio": 16,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d68450f68e474994ee643"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-12T15:29:09.478Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1d68470f68e474994ee644"
+  },
+  "fecha": {
+    "$date": "2026-12-12T15:29:11.094Z"
+  },
+  "pedido": "1797089351094",
+  "estado": 3,
+  "precio_total": 24,
+  "productos": [
+    {
+      "producto_id": "prod-1",
+      "nombre": "Pedido Simulado #4308",
+      "precio": 24,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d68470f68e474994ee645"
+      }
+    }
+  ],
+  "actualizadoEn": {
+    "$date": "2026-12-12T15:29:11.094Z"
+  },
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1d7550dfc2c0f0e0eb67b7"
+  },
+  "fecha": {
+    "$date": "2026-12-12T16:24:48.262Z"
+  },
+  "pedido": "1797092688262",
+  "estado": 3,
+  "precio_total": 24,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7550dfc2c0f0e0eb67b8"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7550dfc2c0f0e0eb67b9"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7550dfc2c0f0e0eb67ba"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7550dfc2c0f0e0eb67bb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1d7611dfc2c0f0e0eb67c0"
+  },
+  "fecha": {
+    "$date": "2026-12-12T16:28:01.817Z"
+  },
+  "pedido": "1797092881817",
+  "estado": 3,
+  "precio_total": 8,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7611dfc2c0f0e0eb67c1"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7611dfc2c0f0e0eb67c2"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7611dfc2c0f0e0eb67c3"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1d7611dfc2c0f0e0eb67c4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1da47f361f8a3f5d4e7e7f"
+  },
+  "fecha": {
+    "$date": "2026-12-12T19:46:07.222Z"
+  },
+  "pedido": "1797104767222",
+  "estado": 3,
+  "precio_total": 3,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da47f361f8a3f5d4e7e80"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da47f361f8a3f5d4e7e81"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da47f361f8a3f5d4e7e82"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1da51b361f8a3f5d4e7e86"
+  },
+  "fecha": {
+    "$date": "2026-12-12T19:48:43.692Z"
+  },
+  "pedido": "1797104923692",
+  "estado": 3,
+  "precio_total": 34,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da51b361f8a3f5d4e7e87"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da51b361f8a3f5d4e7e88"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da51b361f8a3f5d4e7e89"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da51b361f8a3f5d4e7e8a"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da51b361f8a3f5d4e7e8b"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da51b361f8a3f5d4e7e8c"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1da51b361f8a3f5d4e7e8d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbec482c44324d084daef"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:12.422Z"
+  },
+  "pedido": "1797111492422",
+  "estado": 3,
+  "precio_total": 14,
+  "productos": [
+    {
+      "producto_id": "SIM-9839",
+      "nombre": "Pedido Simulado #9839",
+      "precio": 14,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbec482c44324d084daf0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbec582c44324d084daf1"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:13.133Z"
+  },
+  "pedido": "1797111493133",
+  "estado": 3,
+  "precio_total": 14,
+  "productos": [
+    {
+      "producto_id": "SIM-1288",
+      "nombre": "Pedido Simulado #1288",
+      "precio": 14,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbec582c44324d084daf2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbec582c44324d084daf3"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:13.851Z"
+  },
+  "pedido": "1797111493851",
+  "estado": 3,
+  "precio_total": 8,
+  "productos": [
+    {
+      "producto_id": "SIM-1403",
+      "nombre": "Pedido Simulado #1403",
+      "precio": 8,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbec582c44324d084daf4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbeca82c44324d084daf8"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:18.259Z"
+  },
+  "pedido": "1797111498259",
+  "estado": 3,
+  "precio_total": 17,
+  "productos": [
+    {
+      "producto_id": "SIM-4598",
+      "nombre": "Pedido Simulado #4598",
+      "precio": 17,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbeca82c44324d084daf9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbeca82c44324d084dafa"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:18.413Z"
+  },
+  "pedido": "1797111498413",
+  "estado": 3,
+  "precio_total": 11,
+  "productos": [
+    {
+      "producto_id": "SIM-4860",
+      "nombre": "Pedido Simulado #4860",
+      "precio": 11,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbeca82c44324d084dafb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbecb82c44324d084dafd"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:19.338Z"
+  },
+  "pedido": "1797111499338",
+  "estado": 3,
+  "precio_total": 17,
+  "productos": [
+    {
+      "producto_id": "SIM-5683",
+      "nombre": "Pedido Simulado #5683",
+      "precio": 17,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbecb82c44324d084dafe"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbecf82c44324d084db04"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:23.687Z"
+  },
+  "pedido": "1797111503687",
+  "estado": 3,
+  "precio_total": 18,
+  "productos": [
+    {
+      "producto_id": "SIM-4359",
+      "nombre": "Pedido Simulado #4359",
+      "precio": 18,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbecf82c44324d084db05"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbecf82c44324d084db06"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:23.837Z"
+  },
+  "pedido": "1797111503837",
+  "estado": 3,
+  "precio_total": 5,
+  "productos": [
+    {
+      "producto_id": "SIM-8704",
+      "nombre": "Pedido Simulado #8704",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbecf82c44324d084db07"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbed082c44324d084db08"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:24.500Z"
+  },
+  "pedido": "1797111504500",
+  "estado": 3,
+  "precio_total": 11,
+  "productos": [
+    {
+      "producto_id": "SIM-4389",
+      "nombre": "Pedido Simulado #4389",
+      "precio": 11,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbed082c44324d084db09"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbed382c44324d084db10"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:27.855Z"
+  },
+  "pedido": "1797111507855",
+  "estado": 3,
+  "precio_total": 21,
+  "productos": [
+    {
+      "producto_id": "SIM-8331",
+      "nombre": "Pedido Simulado #8331",
+      "precio": 21,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbed382c44324d084db11"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbed482c44324d084db12"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:28.462Z"
+  },
+  "pedido": "1797111508462",
+  "estado": 3,
+  "precio_total": 7,
+  "productos": [
+    {
+      "producto_id": "SIM-2428",
+      "nombre": "Pedido Simulado #2428",
+      "precio": 7,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbed482c44324d084db13"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbed582c44324d084db15"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:29.672Z"
+  },
+  "pedido": "1797111509672",
+  "estado": 3,
+  "precio_total": 15,
+  "productos": [
+    {
+      "producto_id": "SIM-5835",
+      "nombre": "Pedido Simulado #5835",
+      "precio": 15,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbed582c44324d084db16"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbed982c44324d084db1c"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:33.103Z"
+  },
+  "pedido": "1797111513103",
+  "estado": 3,
+  "precio_total": 8,
+  "productos": [
+    {
+      "producto_id": "SIM-2260",
+      "nombre": "Pedido Simulado #2260",
+      "precio": 8,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbed982c44324d084db1d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbed982c44324d084db1e"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:33.265Z"
+  },
+  "pedido": "1797111513265",
+  "estado": 3,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "SIM-5040",
+      "nombre": "Pedido Simulado #5040",
+      "precio": 12,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbed982c44324d084db1f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbeda82c44324d084db21"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:34.189Z"
+  },
+  "pedido": "1797111514189",
+  "estado": 3,
+  "precio_total": 24,
+  "productos": [
+    {
+      "producto_id": "SIM-3262",
+      "nombre": "Pedido Simulado #3262",
+      "precio": 24,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbeda82c44324d084db22"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbedc82c44324d084db28"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:36.957Z"
+  },
+  "pedido": "1797111516957",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "SIM-6211",
+      "nombre": "Pedido Simulado #6211",
+      "precio": 13,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbedc82c44324d084db29"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbedd82c44324d084db2a"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:37.711Z"
+  },
+  "pedido": "1797111517711",
+  "estado": 3,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "SIM-9218",
+      "nombre": "Pedido Simulado #9218",
+      "precio": 12,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbedd82c44324d084db2b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbedf82c44324d084db31"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:39.916Z"
+  },
+  "pedido": "1797111519916",
+  "estado": 3,
+  "precio_total": 5,
+  "productos": [
+    {
+      "producto_id": "SIM-6514",
+      "nombre": "Pedido Simulado #6514",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbedf82c44324d084db32"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee082c44324d084db33"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:40.680Z"
+  },
+  "pedido": "1797111520680",
+  "estado": 3,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "SIM-2745",
+      "nombre": "Pedido Simulado #2745",
+      "precio": 12,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee082c44324d084db34"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee182c44324d084db36"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:41.557Z"
+  },
+  "pedido": "1797111521557",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "SIM-8072",
+      "nombre": "Pedido Simulado #8072",
+      "precio": 13,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee182c44324d084db37"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee382c44324d084db3c"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:43.168Z"
+  },
+  "pedido": "1797111523168",
+  "estado": 3,
+  "precio_total": 23,
+  "productos": [
+    {
+      "producto_id": "SIM-9193",
+      "nombre": "Pedido Simulado #9193",
+      "precio": 23,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee382c44324d084db3d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee582c44324d084db3f"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:45.080Z"
+  },
+  "pedido": "1797111525080",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "SIM-2596",
+      "nombre": "Pedido Simulado #2596",
+      "precio": 13,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee582c44324d084db40"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee682c44324d084db43"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:46.093Z"
+  },
+  "pedido": "1797111526093",
+  "estado": 3,
+  "precio_total": 6,
+  "productos": [
+    {
+      "producto_id": "SIM-6884",
+      "nombre": "Pedido Simulado #6884",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee682c44324d084db44"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee882c44324d084db93"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:48.238Z"
+  },
+  "pedido": "1797111528238",
+  "estado": 3,
+  "precio_total": 16,
+  "productos": [
+    {
+      "producto_id": "SIM-3223",
+      "nombre": "Pedido Simulado #3223",
+      "precio": 16,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee882c44324d084db94"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee882c44324d084db96"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:48.999Z"
+  },
+  "pedido": "1797111528999",
+  "estado": 3,
+  "precio_total": 6,
+  "productos": [
+    {
+      "producto_id": "SIM-3794",
+      "nombre": "Pedido Simulado #3794",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee882c44324d084db97"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbee982c44324d084db98"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:49.715Z"
+  },
+  "pedido": "1797111529715",
+  "estado": 3,
+  "precio_total": 24,
+  "productos": [
+    {
+      "producto_id": "SIM-9385",
+      "nombre": "Pedido Simulado #9385",
+      "precio": 24,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbee982c44324d084db99"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbef382c44324d084dbb0"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:38:59.176Z"
+  },
+  "pedido": "1797111539176",
+  "estado": 3,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "SIM-7815",
+      "nombre": "Pedido Simulado #7815",
+      "precio": 9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbef382c44324d084dbb1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbef482c44324d084dbb4"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:39:00.299Z"
+  },
+  "pedido": "1797111540299",
+  "estado": 3,
+  "precio_total": 17,
+  "productos": [
+    {
+      "producto_id": "SIM-3277",
+      "nombre": "Pedido Simulado #3277",
+      "precio": 17,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbef482c44324d084dbb5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbef882c44324d084dbbe"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:39:04.603Z"
+  },
+  "pedido": "1797111544603",
+  "estado": 3,
+  "precio_total": 16,
+  "productos": [
+    {
+      "producto_id": "SIM-5259",
+      "nombre": "Pedido Simulado #5259",
+      "precio": 16,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbef882c44324d084dbbf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbef882c44324d084dbc0"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:39:04.805Z"
+  },
+  "pedido": "1797111544805",
+  "estado": 3,
+  "precio_total": 23,
+  "productos": [
+    {
+      "producto_id": "SIM-5510",
+      "nombre": "Pedido Simulado #5510",
+      "precio": 23,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbef882c44324d084dbc1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbefa82c44324d084dbc2"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:39:06.080Z"
+  },
+  "pedido": "1797111546080",
+  "estado": 3,
+  "precio_total": 11,
+  "productos": [
+    {
+      "producto_id": "SIM-2963",
+      "nombre": "Pedido Simulado #2963",
+      "precio": 11,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbefa82c44324d084dbc3"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbefb82c44324d084dbc7"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:39:07.374Z"
+  },
+  "pedido": "1797111547374",
+  "estado": 3,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "SIM-2566",
+      "nombre": "Pedido Simulado #2566",
+      "precio": 9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbefb82c44324d084dbc8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbefe82c44324d084dbd0"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:39:10.234Z"
+  },
+  "pedido": "1797111550234",
+  "estado": 3,
+  "precio_total": 16,
+  "productos": [
+    {
+      "producto_id": "SIM-4624",
+      "nombre": "Pedido Simulado #4624",
+      "precio": 16,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbefe82c44324d084dbd1"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbf0082c44324d084dbd5"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:39:12.586Z"
+  },
+  "pedido": "1797111552586",
+  "estado": 3,
+  "precio_total": 19,
+  "productos": [
+    {
+      "producto_id": "SIM-8836",
+      "nombre": "Pedido Simulado #8836",
+      "precio": 19,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbf0082c44324d084dbd6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1dbf9d82c44324d084dc33"
+  },
+  "fecha": {
+    "$date": "2026-12-12T21:41:49.866Z"
+  },
+  "pedido": "1797111709866",
+  "estado": 3,
+  "precio_total": 5,
+  "productos": [
+    {
+      "producto_id": "SIM-8705",
+      "nombre": "Pedido Simulado #8705",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1dbf9d82c44324d084dc34"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1de61e15f520da43314f0b"
+  },
+  "fecha": {
+    "$date": "2026-12-13T00:26:06.604Z"
+  },
+  "pedido": "1797121566604",
+  "estado": 3,
+  "precio_total": 10,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1de61e15f520da43314f0c"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Sprite",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1de61e15f520da43314f0d"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1de61e15f520da43314f0e"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1de61e15f520da43314f0f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1de68215f520da43315364"
+  },
+  "fecha": {
+    "$date": "2026-12-13T00:27:46.921Z"
+  },
+  "pedido": "1797121666921",
+  "estado": 3,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1de68215f520da43315365"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1de68215f520da43315366"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1de68215f520da43315367"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93bfc60ea6403cce244d"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:46:55.477Z"
+  },
+  "pedido": "1797166015477",
+  "estado": 3,
+  "precio_total": 10.9,
+  "productos": [
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93bfc60ea6403cce244e"
+      }
+    },
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93bfc60ea6403cce244f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93bfc60ea6403cce24b2"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:46:55.806Z"
+  },
+  "pedido": "1797166015806",
+  "estado": 3,
+  "precio_total": 10,
+  "productos": [
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93bfc60ea6403cce24b3"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93bfc60ea6403cce24b4"
+      }
+    },
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93bfc60ea6403cce24b5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93c0c60ea6403cce25e2"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:46:56.534Z"
+  },
+  "pedido": "1797166016534",
+  "estado": 3,
+  "precio_total": 8,
+  "productos": [
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c0c60ea6403cce25e3"
+      }
+    },
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c0c60ea6403cce25e4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93c4c60ea6403cce271b"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:00.723Z"
+  },
+  "pedido": "1797166020723",
+  "estado": 3,
+  "precio_total": 21.3,
+  "productos": [
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce271c"
+      }
+    },
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce271d"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce271e"
+      }
+    },
+    {
+      "producto_id": "8",
+      "nombre": "Grand McExtreme Bacon",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce271f"
+      }
+    },
+    {
+      "producto_id": "34",
+      "nombre": "Galleta",
+      "precio": 2.4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce2720"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93c4c60ea6403cce2721"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:00.811Z"
+  },
+  "pedido": "1797166020811",
+  "estado": 3,
+  "precio_total": 21.9,
+  "productos": [
+    {
+      "producto_id": "3",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce2722"
+      }
+    },
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce2723"
+      }
+    },
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce2724"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c4c60ea6403cce2725"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93c5c60ea6403cce28e3"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:01.943Z"
+  },
+  "pedido": "1797166021943",
+  "estado": 3,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "8",
+      "nombre": "Grand McExtreme Bacon",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c5c60ea6403cce28e4"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c5c60ea6403cce28e5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93c9c60ea6403cce2b21"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:05.002Z"
+  },
+  "pedido": "1797166025002",
+  "estado": 3,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c9c60ea6403cce2b22"
+      }
+    },
+    {
+      "producto_id": "3",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c9c60ea6403cce2b23"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93c9c60ea6403cce2b24"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:05.029Z"
+  },
+  "pedido": "1797166025029",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c9c60ea6403cce2b25"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c9c60ea6403cce2b26"
+      }
+    },
+    {
+      "producto_id": "16",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c9c60ea6403cce2b27"
+      }
+    },
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93c9c60ea6403cce2b28"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93cac60ea6403cce2df4"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:06.127Z"
+  },
+  "pedido": "1797166026127",
+  "estado": 3,
+  "precio_total": 8,
+  "productos": [
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cac60ea6403cce2df5"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cac60ea6403cce2df6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93cdc60ea6403cce2fe2"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:09.724Z"
+  },
+  "pedido": "1797166029724",
+  "estado": 3,
+  "precio_total": 16.9,
+  "productos": [
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cdc60ea6403cce2fe3"
+      }
+    },
+    {
+      "producto_id": "3",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cdc60ea6403cce2fe4"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cdc60ea6403cce2fe5"
+      }
+    },
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cdc60ea6403cce2fe6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93cec60ea6403cce3063"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:10.333Z"
+  },
+  "pedido": "1797166030333",
+  "estado": 3,
+  "precio_total": 15.8,
+  "productos": [
+    {
+      "producto_id": "34",
+      "nombre": "Galleta",
+      "precio": 2.4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce3064"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce3065"
+      }
+    },
+    {
+      "producto_id": "34",
+      "nombre": "Galleta",
+      "precio": 2.4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce3066"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce3067"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93cec60ea6403cce3068"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:10.338Z"
+  },
+  "pedido": "1797166030338",
+  "estado": 3,
+  "precio_total": 19.4,
+  "productos": [
+    {
+      "producto_id": "34",
+      "nombre": "Galleta",
+      "precio": 2.4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce3069"
+      }
+    },
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce306a"
+      }
+    },
+    {
+      "producto_id": "15",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce306b"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce306c"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93cec60ea6403cce306d"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93d3c60ea6403cce3533"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:15.210Z"
+  },
+  "pedido": "1797166035210",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce3534"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce3535"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce3536"
+      }
+    },
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce3537"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93d3c60ea6403cce3652"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:15.599Z"
+  },
+  "pedido": "1797166035599",
+  "estado": 3,
+  "precio_total": 7,
+  "productos": [
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce3653"
+      }
+    },
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce3654"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1e93d3c60ea6403cce36e0"
+  },
+  "fecha": {
+    "$date": "2026-12-13T12:47:15.670Z"
+  },
+  "pedido": "1797166035670",
+  "estado": 3,
+  "precio_total": 16,
+  "productos": [
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce36e1"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce36e2"
+      }
+    },
+    {
+      "producto_id": "16",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce36e3"
+      }
+    },
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1e93d3c60ea6403cce36e4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ea5a125cbe62abc4b6e93"
+  },
+  "fecha": {
+    "$date": "2026-12-13T14:03:13.246Z"
+  },
+  "pedido": "1797170593246",
+  "estado": 3,
+  "precio_total": 20,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea5a125cbe62abc4b6e94"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea5a125cbe62abc4b6e95"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea5a125cbe62abc4b6e96"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea5a125cbe62abc4b6e97"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ea6ae25cbe62abc4b7119"
+  },
+  "fecha": {
+    "$date": "2026-12-13T14:07:42.722Z"
+  },
+  "pedido": "1797170862722",
+  "estado": 3,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea6ae25cbe62abc4b711a"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea6ae25cbe62abc4b711b"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ea83425cbe62abc4b711e"
+  },
+  "fecha": {
+    "$date": "2026-12-13T14:14:12.856Z"
+  },
+  "pedido": "1797171252856",
+  "estado": 3,
+  "precio_total": 8,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea83425cbe62abc4b711f"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea83425cbe62abc4b7120"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ea94625cbe62abc4b73a9"
+  },
+  "fecha": {
+    "$date": "2026-12-13T14:18:46.862Z"
+  },
+  "pedido": "1797171526862",
+  "estado": 3,
+  "precio_total": 4,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea94625cbe62abc4b73aa"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ea94625cbe62abc4b73ab"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1eadb43302873282d9543b"
+  },
+  "fecha": {
+    "$date": "2026-12-13T14:37:40.418Z"
+  },
+  "pedido": "1797172660418",
+  "estado": 3,
+  "precio_total": 10,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eadb43302873282d9543c"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eadb43302873282d9543d"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eadb43302873282d9543e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1eb00081469f1f604898f4"
+  },
+  "fecha": {
+    "$date": "2026-12-13T14:47:28.508Z"
+  },
+  "pedido": "1797173248508",
+  "estado": 3,
+  "precio_total": 20,
+  "productos": [
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eb00081469f1f604898f5"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eb00081469f1f604898f6"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eb00081469f1f604898f7"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eb00081469f1f604898f8"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eb00081469f1f604898f9"
+      }
+    },
+    {
+      "producto_id": "local",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1eb00081469f1f604898fa"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00481469f1f60489a5d"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:04.701Z"
+  },
+  "pedido": "1797181444701",
+  "estado": 3,
+  "precio_total": 7,
+  "productos": [
+    {
+      "producto_id": "16",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a5e"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a5f"
+      }
+    },
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a60"
+      }
+    },
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a61"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00481469f1f60489a62"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:04.819Z"
+  },
+  "pedido": "1797181444819",
+  "estado": 3,
+  "precio_total": 14,
+  "productos": [
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a63"
+      }
+    },
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a64"
+      }
+    },
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a65"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00481469f1f60489a66"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00581469f1f60489c6d"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:05.806Z"
+  },
+  "pedido": "1797181445806",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00581469f1f60489c6e"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00581469f1f60489c6f"
+      }
+    },
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00581469f1f60489c70"
+      }
+    },
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00581469f1f60489c71"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00981469f1f60489fe4"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:09.823Z"
+  },
+  "pedido": "1797181449824",
+  "estado": 3,
+  "precio_total": 20,
+  "productos": [
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00981469f1f60489fe5"
+      }
+    },
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00981469f1f60489fe6"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00981469f1f60489fe7"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00981469f1f60489fe8"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00981469f1f60489fe9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00a81469f1f6048a0a2"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:10.105Z"
+  },
+  "pedido": "1797181450105",
+  "estado": 3,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00a81469f1f6048a0a3"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00a81469f1f6048a0a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00b81469f1f6048a2c8"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:11.177Z"
+  },
+  "pedido": "1797181451177",
+  "estado": 3,
+  "precio_total": 10,
+  "productos": [
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00b81469f1f6048a2c9"
+      }
+    },
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00b81469f1f6048a2ca"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00b81469f1f6048a2cb"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00f81469f1f6048a730"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:15.921Z"
+  },
+  "pedido": "1797181455921",
+  "estado": 3,
+  "precio_total": 19,
+  "productos": [
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00f81469f1f6048a731"
+      }
+    },
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00f81469f1f6048a732"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00f81469f1f6048a733"
+      }
+    },
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00f81469f1f6048a734"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00f81469f1f6048a735"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed00f81469f1f6048a7f3"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:15.994Z"
+  },
+  "pedido": "1797181455994",
+  "estado": 3,
+  "precio_total": 7,
+  "productos": [
+    {
+      "producto_id": "16",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00f81469f1f6048a7f4"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed00f81469f1f6048a7f5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed01081469f1f6048a7f6"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:16.001Z"
+  },
+  "pedido": "1797181456001",
+  "estado": 3,
+  "precio_total": 6,
+  "productos": [
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01081469f1f6048a7f7"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01081469f1f6048a7f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed01381469f1f6048ae14"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:19.920Z"
+  },
+  "pedido": "1797181459920",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "16",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01381469f1f6048ae15"
+      }
+    },
+    {
+      "producto_id": "3",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01381469f1f6048ae16"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01381469f1f6048ae17"
+      }
+    },
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01381469f1f6048ae18"
+      }
+    },
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01381469f1f6048ae19"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed01481469f1f6048aee5"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:20.903Z"
+  },
+  "pedido": "1797181460903",
+  "estado": 3,
+  "precio_total": 18.9,
+  "productos": [
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01481469f1f6048aee6"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01481469f1f6048aee7"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01481469f1f6048aee8"
+      }
+    },
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01481469f1f6048aee9"
+      }
+    },
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01481469f1f6048aeea"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed01581469f1f6048b150"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:21.931Z"
+  },
+  "pedido": "1797181461931",
+  "estado": 3,
+  "precio_total": 17.9,
+  "productos": [
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01581469f1f6048b151"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01581469f1f6048b152"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01581469f1f6048b153"
+      }
+    },
+    {
+      "producto_id": "16",
+      "nombre": "Zumo de Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01581469f1f6048b154"
+      }
+    },
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01581469f1f6048b155"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed01781469f1f6048b49d"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:23.850Z"
+  },
+  "pedido": "1797181463850",
+  "estado": 3,
+  "precio_total": 16.9,
+  "productos": [
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01781469f1f6048b49e"
+      }
+    },
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01781469f1f6048b49f"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01781469f1f6048b4a0"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed01981469f1f6048b7f7"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:25.963Z"
+  },
+  "pedido": "1797181465963",
+  "estado": 3,
+  "precio_total": 3,
+  "productos": [
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01981469f1f6048b7f8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed01b81469f1f6048b9a6"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:04:27.083Z"
+  },
+  "pedido": "1797181467083",
+  "estado": 3,
+  "precio_total": 3,
+  "productos": [
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01b81469f1f6048b9a7"
+      }
+    },
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed01b81469f1f6048b9a8"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3e9778299f84249c048"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:41.884Z"
+  },
+  "pedido": "1797182441884",
+  "estado": 3,
+  "precio_total": 17,
+  "productos": [
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3e9778299f84249c049"
+      }
+    },
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3e9778299f84249c04a"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3e9778299f84249c04b"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3e9778299f84249c04c"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3eb778299f84249c3b9"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:43.892Z"
+  },
+  "pedido": "1797182443892",
+  "estado": 3,
+  "precio_total": 2,
+  "productos": [
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3eb778299f84249c3ba"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3ec778299f84249c64d"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:44.233Z"
+  },
+  "pedido": "1797182444233",
+  "estado": 3,
+  "precio_total": 15,
+  "productos": [
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ec778299f84249c64e"
+      }
+    },
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ec778299f84249c64f"
+      }
+    },
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ec778299f84249c650"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ec778299f84249c651"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ec778299f84249c652"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3ee778299f84249c8f3"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:46.389Z"
+  },
+  "pedido": "1797182446389",
+  "estado": 3,
+  "precio_total": 6,
+  "productos": [
+    {
+      "producto_id": "3",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ee778299f84249c8f4"
+      }
+    },
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ee778299f84249c8f5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3ef778299f84249d1d6"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:47.883Z"
+  },
+  "pedido": "1797182447883",
+  "estado": 3,
+  "precio_total": 14,
+  "productos": [
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ef778299f84249d1d7"
+      }
+    },
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ef778299f84249d1d8"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ef778299f84249d1d9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3f0778299f84249d3a4"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:48.670Z"
+  },
+  "pedido": "1797182448670",
+  "estado": 3,
+  "precio_total": 13,
+  "productos": [
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f0778299f84249d3a5"
+      }
+    },
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f0778299f84249d3a6"
+      }
+    },
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f0778299f84249d3a7"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f0778299f84249d3a8"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f0778299f84249d3a9"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3f2778299f84249db06"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:50.300Z"
+  },
+  "pedido": "1797182450300",
+  "estado": 3,
+  "precio_total": 14,
+  "productos": [
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f2778299f84249db07"
+      }
+    },
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f2778299f84249db08"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f2778299f84249db09"
+      }
+    },
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f2778299f84249db0a"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3f4778299f84249e283"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:52.481Z"
+  },
+  "pedido": "1797182452481",
+  "estado": 3,
+  "precio_total": 5,
+  "productos": [
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f4778299f84249e284"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3f5778299f84249e463"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:53.309Z"
+  },
+  "pedido": "1797182453309",
+  "estado": 3,
+  "precio_total": 15,
+  "productos": [
+    {
+      "producto_id": "13",
+      "nombre": "Sprite",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f5778299f84249e464"
+      }
+    },
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f5778299f84249e465"
+      }
+    },
+    {
+      "producto_id": "8",
+      "nombre": "Grand McExtreme Bacon",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f5778299f84249e466"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f5778299f84249e467"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f5778299f84249e468"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3f5778299f84249e651"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:53.852Z"
+  },
+  "pedido": "1797182453852",
+  "estado": 3,
+  "precio_total": 1,
+  "productos": [
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3f5778299f84249e652"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3fa778299f84249f3cd"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:58.020Z"
+  },
+  "pedido": "1797182458020",
+  "estado": 3,
+  "precio_total": 24.9,
+  "productos": [
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3ce"
+      }
+    },
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3cf"
+      }
+    },
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3d0"
+      }
+    },
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3d1"
+      }
+    },
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3d2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3fa778299f84249f3d3"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:58.128Z"
+  },
+  "pedido": "1797182458128",
+  "estado": 3,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3d4"
+      }
+    },
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3d5"
+      }
+    },
+    {
+      "producto_id": "15",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3d6"
+      }
+    },
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fa778299f84249f3d7"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3fb778299f84249f9d1"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:20:59.596Z"
+  },
+  "pedido": "1797182459596",
+  "estado": 3,
+  "precio_total": 14,
+  "productos": [
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fb778299f84249f9d2"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fb778299f84249f9d3"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fb778299f84249f9d4"
+      }
+    },
+    {
+      "producto_id": "6",
+      "nombre": "Hamburguesa con Queso",
+      "precio": 1,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fb778299f84249f9d5"
+      }
+    },
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fb778299f84249f9d6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3fe778299f8424a0605"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:02.953Z"
+  },
+  "pedido": "1797182462953",
+  "estado": 3,
+  "precio_total": 3,
+  "productos": [
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3fe778299f8424a0606"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed3ff778299f8424a0814"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:03.819Z"
+  },
+  "pedido": "1797182463819",
+  "estado": 3,
+  "precio_total": 6,
+  "productos": [
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ff778299f8424a0815"
+      }
+    },
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed3ff778299f8424a0816"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed400778299f8424a0a2d"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:04.002Z"
+  },
+  "pedido": "1797182464002",
+  "estado": 2,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "3",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed400778299f8424a0a2e"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed400778299f8424a0a2f"
+      }
+    },
+    {
+      "producto_id": "15",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed400778299f8424a0a30"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed403778299f8424a18b4"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:07.090Z"
+  },
+  "pedido": "1797182467090",
+  "estado": 2,
+  "precio_total": 2,
+  "productos": [
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed403778299f8424a18b5"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed403778299f8424a1aca"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:07.548Z"
+  },
+  "pedido": "1797182467548",
+  "estado": 2,
+  "precio_total": 15,
+  "productos": [
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed403778299f8424a1acb"
+      }
+    },
+    {
+      "producto_id": "11",
+      "nombre": "Fanta Naranja",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed403778299f8424a1acc"
+      }
+    },
+    {
+      "producto_id": "4",
+      "nombre": "McRoyal Deluxe",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed403778299f8424a1acd"
+      }
+    },
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed403778299f8424a1ace"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed403778299f8424a1acf"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed404778299f8424a1f15"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:08.053Z"
+  },
+  "pedido": "1797182468053",
+  "estado": 2,
+  "precio_total": 16,
+  "productos": [
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed404778299f8424a1f16"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed404778299f8424a1f17"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed404778299f8424a1f18"
+      }
+    },
+    {
+      "producto_id": "8",
+      "nombre": "Grand McExtreme Bacon",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed404778299f8424a1f19"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed406778299f8424a29e3"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:10.965Z"
+  },
+  "pedido": "1797182470965",
+  "estado": 1,
+  "precio_total": 11,
+  "productos": [
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed406778299f8424a29e4"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed406778299f8424a29e5"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed406778299f8424a29e6"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed408778299f8424a329f"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:12.822Z"
+  },
+  "pedido": "1797182472822",
+  "estado": 1,
+  "precio_total": 9,
+  "productos": [
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed408778299f8424a32a0"
+      }
+    },
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed408778299f8424a32a1"
+      }
+    },
+    {
+      "producto_id": "3",
+      "nombre": "McPollo",
+      "precio": 4,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed408778299f8424a32a2"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed408778299f8424a32a3"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:12.919Z"
+  },
+  "pedido": "1797182472919",
+  "estado": 0,
+  "precio_total": 2,
+  "productos": [
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed408778299f8424a32a4"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed40a778299f8424a3b7d"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:14.547Z"
+  },
+  "pedido": "1797182474547",
+  "estado": 0,
+  "precio_total": 2,
+  "productos": [
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40a778299f8424a3b7e"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed40e778299f8424a4695"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:18.167Z"
+  },
+  "pedido": "1797182478167",
+  "estado": 0,
+  "precio_total": 16,
+  "productos": [
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a4696"
+      }
+    },
+    {
+      "producto_id": "12",
+      "nombre": "Fanta Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a4697"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a4698"
+      }
+    },
+    {
+      "producto_id": "15",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a4699"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed40e778299f8424a469a"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:18.229Z"
+  },
+  "pedido": "1797182478229",
+  "estado": 0,
+  "precio_total": 18,
+  "productos": [
+    {
+      "producto_id": "17",
+      "nombre": "McFlurry Oreo",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a469b"
+      }
+    },
+    {
+      "producto_id": "7",
+      "nombre": "McRib",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a469c"
+      }
+    },
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a469d"
+      }
+    },
+    {
+      "producto_id": "5",
+      "nombre": "CBO",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a469e"
+      }
+    },
+    {
+      "producto_id": "15",
+      "nombre": "Agua Mineral",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40e778299f8424a469f"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed40f778299f8424a56aa"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:19.908Z"
+  },
+  "pedido": "1797182479908",
+  "estado": 0,
+  "precio_total": 12,
+  "productos": [
+    {
+      "producto_id": "19",
+      "nombre": "McFlurry M&Ms",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40f778299f8424a56ab"
+      }
+    },
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40f778299f8424a56ac"
+      }
+    },
+    {
+      "producto_id": "1",
+      "nombre": "Big Mac",
+      "precio": 6,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed40f778299f8424a56ad"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed411778299f8424a58fd"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:21.840Z"
+  },
+  "pedido": "1797182481840",
+  "estado": 0,
+  "precio_total": 11.9,
+  "productos": [
+    {
+      "producto_id": "31",
+      "nombre": "Apple",
+      "precio": 8.9,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed411778299f8424a58fe"
+      }
+    },
+    {
+      "producto_id": "18",
+      "nombre": "McFlurry KitKat",
+      "precio": 3,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed411778299f8424a58ff"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed414778299f8424a6250"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:24.249Z"
+  },
+  "pedido": "1797182484249",
+  "estado": 0,
+  "precio_total": 7,
+  "productos": [
+    {
+      "producto_id": "2",
+      "nombre": "Cuarto de Libra con Queso",
+      "precio": 5,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed414778299f8424a6251"
+      }
+    },
+    {
+      "producto_id": "14",
+      "nombre": "Aquarius Limón",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed414778299f8424a6252"
+      }
+    }
+  ],
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ed415778299f8424a6bb4"
+  },
+  "fecha": {
+    "$date": "2026-12-13T17:21:25.188Z"
+  },
+  "pedido": "1797182485188",
+  "estado": 0,
+  "precio_total": 4,
+  "productos": [
+    {
+      "producto_id": "9",
+      "nombre": "Coca-Cola",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed415778299f8424a6bb5"
+      }
+    },
+    {
+      "producto_id": "10",
+      "nombre": "Coca-Cola Zero",
+      "precio": 2,
+      "cantidad": 1,
+      "_id": {
+        "$oid": "6b1ed415778299f8424a6bb6"
+      }
+    }
+  ],
+  "__v": 0
+}]

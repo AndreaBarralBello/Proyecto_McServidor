@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MC_SERVIDOR</title>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, sans-serif; }
+    body {
+      margin: 0; padding: 20px; min-height: 100vh;
+      background-color: #fff6df;
+      background-image: radial-gradient(circle at top left, rgba(250, 204, 21, 0.3), transparent 45%),
+                        radial-gradient(circle at top right, rgba(220, 38, 38, 0.12), transparent 45%);
+      color: #3b2314;
+    }
+    .cabecera-marca {
+      text-align: center; margin-bottom: 18px; padding: 16px;
+      border-radius: 14px; background: rgba(255, 255, 255, 0.82);
+      border: 2px solid #5c3a21; box-shadow: 0 4px 12px rgba(92, 58, 33, 0.08);
+    }
+    .titulo-servidor {
+      margin: 0; font-size: 54px; font-weight: 900; letter-spacing: 2px;
+      color: #b91c1c; text-shadow: 2px 2px 0 #facc15;
+    }
+    .tablero-columnas {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; align-items: start;
+    }
+    .columna-estado {
+      background: rgba(255, 255, 255, 0.76); border: 2px solid #5c3a21;
+      border-radius: 12px; padding: 10px; min-height: 68vh;
+      box-shadow: 0 3px 10px rgba(92, 58, 33, 0.07);
+    }
+    .estado-box {
+      padding: 12px; border-radius: 9px; border: 2px solid #5c3a21;
+      font-weight: bold; text-align: center; margin-bottom: 12px;
+    }
+    .estado-box.espera { background: #facc15; color: #3b2314; }
+    .estado-box.cocinando { background: #d97706; color: #ffffff; }
+    .estado-box.listo { background: #dc2626; color: #ffffff; }
+    .estado-box.recogido { background: #6b4423; color: #fff8e7; }
+    
+    .estado-titulo { font-size: 15px; display: block; }
+    .estado-conteo { font-size: 13px; margin-top: 4px; display: block; opacity: 0.95; }
+    .lista-columna { display: flex; flex-direction: column; gap: 12px; }
+    
+    .cuadrado {
+      width: 100%; min-height: 150px; border-radius: 10px; padding: 11px;
+      border: 2px solid #5c3a21; display: flex; flex-direction: column;
+      justify-content: space-between; box-shadow: 0 2px 6px rgba(59, 35, 20, 0.08);
+    }
+    .cuadrado.s-espera { background-color: #fef08a; border-color: #eab308; color: #3b2314; }
+    .cuadrado.s-cocinando { background-color: #fde68a; border-color: #d97706; color: #3b2314; }
+    .cuadrado.s-listo { background-color: #fee2e2; border-color: #dc2626; color: #7f1d1d; }
+    .cuadrado.s-recogido { background-color: #e7d7c9; border-color: #6b4423; color: #3b2314; }
+    
+    .pedido-num { font-size: 16px; font-weight: bold; }
+    .pedido-etiqueta { font-size: 11px; font-weight: bold; text-transform: uppercase; margin-top: 2px; }
+    .pedido-lista { list-style: none; margin: 8px 0; padding: 0; font-size: 12px; }
+    .pedido-lista li { margin-bottom: 3px; }
+    .pedido-total { font-size: 13px; font-weight: bold; color: #b91c1c; }
+
+    @media (max-width: 900px) {
+      .tablero-columnas { grid-template-columns: repeat(2, 1fr); }
+      .titulo-servidor { font-size: 38px; }
+    }
+    @media (max-width: 560px) {
+      .tablero-columnas { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="cabecera-marca">
+    <h1 class="titulo-servidor">MC_SERVIDOR</h1>
+  </header>
+
+  <div class="tablero-columnas">
+    <section class="columna-estado">
+      <div class="estado-box espera">
+        <span class="estado-titulo">En espera</span>
+        <span class="estado-conteo" id="cnt-espera">0 pedidos</span>
+      </div>
+      <div id="col-espera" class="lista-columna"></div>
+    </section>
+
+    <section class="columna-estado">
+      <div class="estado-box cocinando">
+        <span class="estado-titulo">Cocinando</span>
+        <span class="estado-conteo" id="cnt-cocinando">0 pedidos</span>
+      </div>
+      <div id="col-cocinando" class="lista-columna"></div>
+    </section>
+
+    <section class="columna-estado">
+      <div class="estado-box listo">
+        <span class="estado-titulo">Listo</span>
+        <span class="estado-conteo" id="cnt-listo">0 pedidos</span>
+      </div>
+      <div id="col-listo" class="lista-columna"></div>
+    </section>
+
+    <section class="columna-estado">
+      <div class="estado-box recogido">
+        <span class="estado-titulo">Recogido</span>
+        <span class="estado-conteo" id="cnt-recogido">0 pedidos</span>
+      </div>
+      <div id="col-recogido" class="lista-columna"></div>
+    </section>
+  </div>
+
+  <script src="http://dam2.colexio-karbo.com:6040/socket.io/socket.io.js"></script>
+  <script>
+    var API_URL = 'http://dam2.colexio-karbo.com:6040';
+    var pedidosMap = {};
+    var socket = io(API_URL);
+
+    // CORREGIDO: Ahora usa los estados 0, 1, 2 y 3
+    function resolverEstado(pedido) {
+      var est = Number(pedido.estado);
+      if (est === 1) return 'cocinando';
+      if (est === 2) return 'listo';
+      if (est === 3) return 'recogido';
+      return 'espera'; // Por defecto es 0
+    }
+
+    function textoEstado(clave) {
+      if (clave === 'cocinando') return 'Cocinando';
+      if (clave === 'listo') return 'Listo';
+      if (clave === 'recogido') return 'Recogido';
+      return 'En espera';
+    }
+
+    function crearCuadrado(pedido) {
+      var clave = resolverEstado(pedido);
+      var card = document.createElement('div');
+      card.className = 'cuadrado s-' + clave;
+
+      var top = document.createElement('div');
+      var num = document.createElement('div');
+      num.className = 'pedido-num';
+      num.textContent = '#' + (pedido.pedido || pedido._id);
+
+      var eti = document.createElement('div');
+      eti.className = 'pedido-etiqueta';
+      eti.textContent = textoEstado(clave);
+
+      top.appendChild(num);
+      top.appendChild(eti);
+
+      var ul = document.createElement('ul');
+      ul.className = 'pedido-lista';
+      if (Array.isArray(pedido.productos)) {
+        for (var i = 0; i < pedido.productos.length; i++) {
+          var p = pedido.productos[i];
+          var li = document.createElement('li');
+          li.textContent = (p.cantidad || 1) + 'x ' + (p.nombre || 'Producto');
+          ul.appendChild(li);
+        }
+      }
+
+      var total = document.createElement('div');
+      total.className = 'pedido-total';
+      total.textContent = Number(pedido.precio_total || 0).toFixed(2) + ' €';
+
+      card.appendChild(top);
+      card.appendChild(ul);
+      card.appendChild(total);
+      return card;
+    }
+
+    function renderizar() {
+      var colEspera = document.getElementById('col-espera');
+      var colCocinando = document.getElementById('col-cocinando');
+      var colListo = document.getElementById('col-listo');
+      var colRecogido = document.getElementById('col-recogido');
+
+      colEspera.innerHTML = '';
+      colCocinando.innerHTML = '';
+      colListo.innerHTML = '';
+      colRecogido.innerHTML = '';
+
+      var conteos = { espera: 0, cocinando: 0, listo: 0, recogido: 0 };
+      var ids = Object.keys(pedidosMap);
+
+      for (var i = 0; i < ids.length; i++) {
+        var p = pedidosMap[ids[i]];
+        var clave = resolverEstado(p);
+        conteos[clave]++;
+
+        var cuadrado = crearCuadrado(p);
+        if (clave === 'cocinando') {
+          colCocinando.appendChild(cuadrado);
+        } else if (clave === 'listo') {
+          colListo.appendChild(cuadrado);
+        } else if (clave === 'recogido') {
+          colRecogido.appendChild(cuadrado);
+        } else {
+          colEspera.appendChild(cuadrado);
+        }
+      }
+
+      document.getElementById('cnt-espera').textContent = conteos.espera + ' pedidos';
+      document.getElementById('cnt-cocinando').textContent = conteos.cocinando + ' pedidos';
+      document.getElementById('cnt-listo').textContent = conteos.listo + ' pedidos';
+      document.getElementById('cnt-recogido').textContent = conteos.recogido + ' pedidos';
+    }
+
+    function cargarPedidos() {
+      fetch(API_URL + '/api/pedidos')
+        .then(function (r) { return r.json(); })
+        .then(function (datos) {
+          pedidosMap = {};
+          if (Array.isArray(datos)) {
+            for (var i = 0; i < datos.length; i++) {
+              if (datos[i] && datos[i]._id) {
+                pedidosMap[String(datos[i]._id)] = datos[i];
+              }
+            }
+          }
+          renderizar();
+        })
+        .catch(function (err) {
+          console.error('Error cargando pedidos:', err);
+        });
+    }
+
+    socket.on('nuevo_pedido', function (pedido) {
+      if (pedido && pedido._id) {
+        pedidosMap[String(pedido._id)] = pedido;
+        renderizar();
+      }
+    });
+
+    socket.on('estado_pedido', function (pedido) {
+      if (pedido && pedido._id) {
+        pedidosMap[String(pedido._id)] = pedido;
+        renderizar();
+      }
+    });
+
+    cargarPedidos();
+  </script>
+</body>
+</html>

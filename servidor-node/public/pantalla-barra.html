@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BARRA</title>
+  <style>
+    * { box-sizing: border-box; font-family: Arial, sans-serif; }
+    body { margin: 0; padding: 20px; min-height: 100vh; background-color: #fff6df; color: #3b2314; }
+    .cabecera-marca { text-align: center; margin-bottom: 18px; padding: 16px; border-radius: 14px; background: rgba(255, 255, 255, 0.82); border: 2px solid #5c3a21; }
+    .titulo-barra { margin: 0; font-size: 54px; font-weight: 900; color: #b91c1c; text-shadow: 2px 2px 0 #facc15; }
+    .tablero-columnas { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; align-items: start; }
+    .columna-estado { background: rgba(255, 255, 255, 0.76); border: 2px solid #5c3a21; border-radius: 12px; padding: 12px; min-height: 68vh; }
+    .estado-box { padding: 14px; border-radius: 9px; border: 2px solid #5c3a21; font-weight: bold; text-align: center; margin-bottom: 14px; }
+    .estado-box.listos { background: #dc2626; color: #ffffff; }
+    .estado-box.recogidos { background: #6b4423; color: #ffffff; }
+    .lista-columna { display: flex; flex-direction: column; gap: 12px; }
+    .cuadrado { width: 100%; min-height: 165px; border-radius: 12px; padding: 14px; border: 2px solid #5c3a21; display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; }
+    .cuadrado.s-listo { background-color: #fee2e2; border-color: #dc2626; }
+    .cuadrado.s-recogido { background-color: #e5e5e5; border-color: #6b4423; opacity: 0.7; }
+    .pedido-num { font-size: 20px; font-weight: bold; }
+    .pedido-lista { list-style: none; margin: 10px 0; padding: 0; font-size: 13px; }
+    .accion-btn { width: 100%; padding: 10px 12px; border: none; border-radius: 9px; font-size: 14px; font-weight: bold; cursor: pointer; }
+    .btn-recogido { background: #6b4423; color: #fff8e7; }
+    .btn-vacio { background: #ccc; color: #666; cursor: not-allowed; }
+  </style>
+</head>
+<body>
+  <header class="cabecera-marca">
+    <h1 class="titulo-barra">BARRA</h1>
+  </header>
+
+  <div class="tablero-columnas">
+    <section class="columna-estado">
+      <div class="estado-box listos">
+        <span class="estado-titulo">Listos para recoger</span>
+        <span class="estado-conteo" id="cnt-listos">0 pedidos</span>
+      </div>
+      <div id="col-listos" class="lista-columna"></div>
+    </section>
+
+    <section class="columna-estado">
+      <div class="estado-box recogidos">
+        <span class="estado-titulo">Recogidos</span>
+        <span class="estado-conteo" id="cnt-recogidos">0 pedidos</span>
+      </div>
+      <div id="col-recogidos" class="lista-columna"></div>
+    </section>
+  </div>
+
+  <script src="http://dam2.colexio-karbo.com:6040/socket.io/socket.io.js"></script>
+  <script>
+    var API_URL = 'http://dam2.colexio-karbo.com:6040';
+    var pedidosMap = {};
+    var socket = io(API_URL);
+
+    // En la barra solo mostramos los que están en estado 2 (Listo) o 3 (Recogido)
+    function renderizar() {
+      var colListos = document.getElementById('col-listos');
+      var colRecogidos = document.getElementById('col-recogidos');
+      colListos.innerHTML = '';
+      colRecogidos.innerHTML = '';
+
+      var cListos = 0;
+      var cRecogidos = 0;
+
+      var ids = Object.keys(pedidosMap);
+      for (var i = 0; i < ids.length; i++) {
+        var p = pedidosMap[ids[i]];
+        var est = Number(p.estado);
+
+        // Si está en espera (0) o cocinando (1), lo ignoramos en la barra
+        if (est === 0 || est === 1) continue;
+
+        var card = document.createElement('div');
+        card.className = 'cuadrado ' + (est === 2 ? 's-listo' : 's-recogido');
+
+        var top = document.createElement('div');
+        var num = document.createElement('div');
+        num.className = 'pedido-num';
+        num.textContent = '#' + (p.pedido || p._id);
+        
+        var ul = document.createElement('ul');
+        ul.className = 'pedido-lista';
+        if (Array.isArray(p.productos)) {
+          for (var j = 0; j < p.productos.length; j++) {
+            var li = document.createElement('li');
+            li.textContent = (p.productos[j].cantidad || 1) + 'x ' + (p.productos[j].nombre || 'Producto');
+            ul.appendChild(li);
+          }
+        }
+
+        top.appendChild(num);
+        card.appendChild(top);
+        card.appendChild(ul);
+
+        var btn = document.createElement('button');
+        btn.type = 'button';
+
+        if (est === 2) {
+          // Si está listo, el botón lo pasa a Recogido (3)
+          btn.className = 'accion-btn btn-recogido';
+          btn.textContent = 'Marcar Recogido';
+          btn.onclick = (function(pedido) {
+            return function() { cambiarEstado(pedido, 3); };
+          })(p);
+          colListos.appendChild(card);
+          cListos++;
+        } else {
+          // Si ya está recogido, no tiene botón de acción
+          btn.className = 'accion-btn btn-vacio';
+          btn.textContent = 'Entregado';
+          btn.disabled = true;
+          colRecogidos.appendChild(card);
+          cRecogidos++;
+        }
+
+        card.appendChild(btn);
+      }
+
+      document.getElementById('cnt-listos').textContent = cListos + ' pedidos';
+      document.getElementById('cnt-recogidos').textContent = cRecogidos + ' pedidos';
+    }
+
+    function cambiarEstado(pedido, nuevoEstado) {
+      var id = String(pedido._id);
+      fetch(API_URL + '/api/pedidos/' + id + '/estado', {
+        method: 'PATCH',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ estado: nuevoEstado })
+      }).then(function(r) {
+        if (r.ok) {
+          pedido.estado = nuevoEstado;
+          pedidosMap[id] = pedido;
+          renderizar();
+        }
+      });
+    }
+
+    function cargarPedidos() {
+      fetch(API_URL + '/api/pedidos')
+        .then(function(r) { return r.json(); })
+        .then(function(lista) {
+          pedidosMap = {};
+          for (var i = 0; i < lista.length; i++) {
+            if (lista[i] && lista[i]._id) {
+              pedidosMap[String(lista[i]._id)] = lista[i];
+            }
+          }
+          renderizar();
+        });
+    }
+
+    socket.on('nuevo_pedido', function(p) { if(p && p._id) { pedidosMap[String(p._id)] = p; renderizar(); } });
+    socket.on('estado_pedido', function(p) { if(p && p._id) { pedidosMap[String(p._id)] = p; renderizar(); } });
+
+    cargarPedidos();
+  </script>
+</body>
+</html>
